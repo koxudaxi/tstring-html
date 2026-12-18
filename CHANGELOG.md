@@ -6,6 +6,23 @@ All notable changes to this project are documented in this file.
 **Full Changelog**: https://github.com/koxudaxi/tstring-html/commits/0.1.0
 
 ---
+## [0.3.0](https://github.com/koxudaxi/tstring-html/releases/tag/0.3.0) - 2026-12-18
+
+## Breaking Changes
+
+### Rust Backend Changes
+* Built on tstring-syntax 0.4.0 - The public functions of `tstring-html`, `tstring-thtml` and `tstring-tdom` take `tstring_syntax::TemplateInput` and return `tstring_syntax` errors, so Rust callers need tstring-syntax 0.4.0 as well. With an older tstring-syntax there are two distinct `TemplateInput` types and the calls do not compile. In tstring-syntax 0.4.0, `InterpolationTypeRequirement` is `#[non_exhaustive]` and has a new `site` field, so it can no longer be built with a struct literal outside the crate. (#19)
+
+## What's Changed
+* Build macOS arm64 wheels on macos-15 runners by @koxudaxi in https://github.com/koxudaxi/tstring-html/pull/21
+* Let the release draft be replayed for merges whose run did not start by @koxudaxi in https://github.com/koxudaxi/tstring-html/pull/20
+* Use tstring-syntax 0.4.0 by @koxudaxi in https://github.com/koxudaxi/tstring-html/pull/19
+
+
+**Full Changelog**: https://github.com/koxudaxi/tstring-html/compare/0.2.1...0.3.0
+
+---
+
 ## [0.2.1](https://github.com/koxudaxi/tstring-html/releases/tag/0.2.1) - 2026-07-05
 
 ## What's Changed
