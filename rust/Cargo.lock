@@ -327,9 +327,9 @@ dependencies = [
 
 [[package]]
 name = "tstring-syntax"
-version = "0.2.2"
+version = "0.4.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2e6021e5e8f36304512dedeb70fce2c8f75a37eb6d823d1747b02e31c5fadd75"
+checksum = "6df296b14a2fa19e4451f836642951a9f671a02c1fd6455fa517047110a51591"
 dependencies = [
  "num-bigint",
 ]
